@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": "aoemod:erosion/erosion_deep_ocean_max",
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": -1,
+        "argument2": "aoemod:erosion/erosion_deep_ocean_min"
+      }
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": 0.5,
+      "argument2": "aoemod:erosion_helper"
+    }
+  },
+  "argument2": "aoemod:erosion/erosion_deep_ocean_min"
+}

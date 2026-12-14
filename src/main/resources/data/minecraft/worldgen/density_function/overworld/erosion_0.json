@@ -1,0 +1,649 @@
+{
+  "type": "minecraft:add",
+  "argument1": "aoemod:erosion/erosion_deep_ocean",
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": "aoemod:erosion/erosion_deep_ocean_beach_transition",
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1,
+            "argument2": "aoemod:erosion/erosion_deep_ocean"
+          }
+        },
+        "argument2": 500.0
+      },
+      "argument2": {
+        "type": "minecraft:min",
+        "argument1": {
+          "type": "minecraft:abs",
+          "argument": {
+            "type": "minecraft:add",
+            "argument1": "minecraft:overworld/continents",
+            "argument2": 0.3
+          }
+        },
+        "argument2": 0.002
+      }
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": "aoemod:erosion/erosion_deep_ocean_beach_transition",
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1,
+            "argument2": "aoemod:erosion/erosion_deep_ocean"
+          }
+        },
+        "argument2": {
+          "type": "minecraft:min",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": 0.5,
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:abs",
+                "argument": {
+                  "type": "minecraft:add",
+                  "argument1": "minecraft:overworld/continents",
+                  "argument2": 0.298
+                }
+              },
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": "minecraft:overworld/continents",
+                "argument2": 0.298
+              }
+            }
+          },
+          "argument2": 0.016
+        }
+      },
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": {
+              "type": "minecraft:add",
+              "argument1": "aoemod:erosion/erosion_beach",
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -1,
+                "argument2": "aoemod:erosion/erosion_deep_ocean_beach_transition"
+              }
+            },
+            "argument2": 500.0
+          },
+          "argument2": {
+            "type": "minecraft:min",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 0.5,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:abs",
+                  "argument": {
+                    "type": "minecraft:add",
+                    "argument1": "minecraft:overworld/continents",
+                    "argument2": 0.28
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:add",
+                  "argument1": "minecraft:overworld/continents",
+                  "argument2": 0.28
+                }
+              }
+            },
+            "argument2": 0.002
+          }
+        },
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": {
+              "type": "minecraft:add",
+              "argument1": "aoemod:erosion/erosion_beach",
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -1,
+                "argument2": "aoemod:erosion/erosion_deep_ocean_beach_transition"
+              }
+            },
+            "argument2": {
+              "type": "minecraft:min",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": 0.5,
+                "argument2": {
+                  "type": "minecraft:add",
+                  "argument1": {
+                    "type": "minecraft:abs",
+                    "argument": {
+                      "type": "minecraft:add",
+                      "argument1": "minecraft:overworld/continents",
+                      "argument2": 0.278
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:add",
+                    "argument1": "minecraft:overworld/continents",
+                    "argument2": 0.278
+                  }
+                }
+              },
+              "argument2": 0.016
+            }
+          },
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": "aoemod:erosion/erosion_jungle",
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": -1,
+                    "argument2": "aoemod:erosion/erosion_beach"
+                  }
+                },
+                "argument2": 90.90909090909092
+              },
+              "argument2": {
+                "type": "minecraft:min",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": 0.5,
+                  "argument2": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:abs",
+                      "argument": {
+                        "type": "minecraft:add",
+                        "argument1": "minecraft:overworld/continents",
+                        "argument2": 0.26
+                      }
+                    },
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": "minecraft:overworld/continents",
+                      "argument2": 0.26
+                    }
+                  }
+                },
+                "argument2": 0.011
+              }
+            },
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": "aoemod:erosion/erosion_jungle",
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": -1,
+                    "argument2": "aoemod:erosion/erosion_beach"
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:min",
+                  "argument1": {
+                    "type": "minecraft:mul",
+                    "argument1": 0.5,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": {
+                        "type": "minecraft:abs",
+                        "argument": {
+                          "type": "minecraft:add",
+                          "argument1": "minecraft:overworld/continents",
+                          "argument2": 0.249
+                        }
+                      },
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": "minecraft:overworld/continents",
+                        "argument2": 0.249
+                      }
+                    }
+                  },
+                  "argument2": 0.088
+                }
+              },
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": {
+                    "type": "minecraft:mul",
+                    "argument1": {
+                      "type": "minecraft:add",
+                      "argument1": "aoemod:erosion/erosion_savanna",
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": -1,
+                        "argument2": "aoemod:erosion/erosion_jungle"
+                      }
+                    },
+                    "argument2": 71.42857142857143
+                  },
+                  "argument2": {
+                    "type": "minecraft:min",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.5,
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": {
+                          "type": "minecraft:abs",
+                          "argument": {
+                            "type": "minecraft:add",
+                            "argument1": "minecraft:overworld/continents",
+                            "argument2": 0.15
+                          }
+                        },
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": "minecraft:overworld/continents",
+                          "argument2": 0.15
+                        }
+                      }
+                    },
+                    "argument2": 0.014
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:add",
+                  "argument1": {
+                    "type": "minecraft:mul",
+                    "argument1": {
+                      "type": "minecraft:add",
+                      "argument1": "aoemod:erosion/erosion_savanna",
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": -1,
+                        "argument2": "aoemod:erosion/erosion_jungle"
+                      }
+                    },
+                    "argument2": {
+                      "type": "minecraft:min",
+                      "argument1": {
+                        "type": "minecraft:mul",
+                        "argument1": 0.5,
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": {
+                            "type": "minecraft:abs",
+                            "argument": {
+                              "type": "minecraft:add",
+                              "argument1": "minecraft:overworld/continents",
+                              "argument2": 0.13599999999999998
+                            }
+                          },
+                          "argument2": {
+                            "type": "minecraft:add",
+                            "argument1": "minecraft:overworld/continents",
+                            "argument2": 0.13599999999999998
+                          }
+                        }
+                      },
+                      "argument2": 0.112
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": {
+                        "type": "minecraft:mul",
+                        "argument1": {
+                          "type": "minecraft:add",
+                          "argument1": "aoemod:erosion/erosion_plains",
+                          "argument2": {
+                            "type": "minecraft:mul",
+                            "argument1": -1,
+                            "argument2": "aoemod:erosion/erosion_savanna"
+                          }
+                        },
+                        "argument2": 76.92307692307692
+                      },
+                      "argument2": {
+                        "type": "minecraft:min",
+                        "argument1": {
+                          "type": "minecraft:mul",
+                          "argument1": 0.5,
+                          "argument2": {
+                            "type": "minecraft:add",
+                            "argument1": {
+                              "type": "minecraft:abs",
+                              "argument": {
+                                "type": "minecraft:add",
+                                "argument1": "minecraft:overworld/continents",
+                                "argument2": 0.01
+                              }
+                            },
+                            "argument2": {
+                              "type": "minecraft:add",
+                              "argument1": "minecraft:overworld/continents",
+                              "argument2": 0.01
+                            }
+                          }
+                        },
+                        "argument2": 0.013
+                      }
+                    },
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": {
+                        "type": "minecraft:mul",
+                        "argument1": {
+                          "type": "minecraft:add",
+                          "argument1": "aoemod:erosion/erosion_plains",
+                          "argument2": {
+                            "type": "minecraft:mul",
+                            "argument1": -1,
+                            "argument2": "aoemod:erosion/erosion_savanna"
+                          }
+                        },
+                        "argument2": {
+                          "type": "minecraft:min",
+                          "argument1": {
+                            "type": "minecraft:mul",
+                            "argument1": 0.5,
+                            "argument2": {
+                              "type": "minecraft:add",
+                              "argument1": {
+                                "type": "minecraft:abs",
+                                "argument": {
+                                  "type": "minecraft:add",
+                                  "argument1": "minecraft:overworld/continents",
+                                  "argument2": -0.002999999999999999
+                                }
+                              },
+                              "argument2": {
+                                "type": "minecraft:add",
+                                "argument1": "minecraft:overworld/continents",
+                                "argument2": -0.002999999999999999
+                              }
+                            }
+                          },
+                          "argument2": 0.104
+                        }
+                      },
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": {
+                          "type": "minecraft:mul",
+                          "argument1": {
+                            "type": "minecraft:mul",
+                            "argument1": {
+                              "type": "minecraft:add",
+                              "argument1": "aoemod:erosion/erosion_snowy_taiga",
+                              "argument2": {
+                                "type": "minecraft:mul",
+                                "argument1": -1,
+                                "argument2": "aoemod:erosion/erosion_plains"
+                              }
+                            },
+                            "argument2": 500.0
+                          },
+                          "argument2": {
+                            "type": "minecraft:min",
+                            "argument1": {
+                              "type": "minecraft:mul",
+                              "argument1": 0.5,
+                              "argument2": {
+                                "type": "minecraft:add",
+                                "argument1": {
+                                  "type": "minecraft:abs",
+                                  "argument": {
+                                    "type": "minecraft:add",
+                                    "argument1": "minecraft:overworld/continents",
+                                    "argument2": -0.12
+                                  }
+                                },
+                                "argument2": {
+                                  "type": "minecraft:add",
+                                  "argument1": "minecraft:overworld/continents",
+                                  "argument2": -0.12
+                                }
+                              }
+                            },
+                            "argument2": 0.002
+                          }
+                        },
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": {
+                            "type": "minecraft:mul",
+                            "argument1": {
+                              "type": "minecraft:add",
+                              "argument1": "aoemod:erosion/erosion_snowy_taiga",
+                              "argument2": {
+                                "type": "minecraft:mul",
+                                "argument1": -1,
+                                "argument2": "aoemod:erosion/erosion_plains"
+                              }
+                            },
+                            "argument2": {
+                              "type": "minecraft:min",
+                              "argument1": {
+                                "type": "minecraft:mul",
+                                "argument1": 0.5,
+                                "argument2": {
+                                  "type": "minecraft:add",
+                                  "argument1": {
+                                    "type": "minecraft:abs",
+                                    "argument": {
+                                      "type": "minecraft:add",
+                                      "argument1": "minecraft:overworld/continents",
+                                      "argument2": -0.122
+                                    }
+                                  },
+                                  "argument2": {
+                                    "type": "minecraft:add",
+                                    "argument1": "minecraft:overworld/continents",
+                                    "argument2": -0.122
+                                  }
+                                }
+                              },
+                              "argument2": 0.016
+                            }
+                          },
+                          "argument2": {
+                            "type": "minecraft:add",
+                            "argument1": {
+                              "type": "minecraft:mul",
+                              "argument1": {
+                                "type": "minecraft:mul",
+                                "argument1": {
+                                  "type": "minecraft:add",
+                                  "argument1": "aoemod:erosion/erosion_grove",
+                                  "argument2": {
+                                    "type": "minecraft:mul",
+                                    "argument1": -1,
+                                    "argument2": "aoemod:erosion/erosion_snowy_taiga"
+                                  }
+                                },
+                                "argument2": 90.90909090909092
+                              },
+                              "argument2": {
+                                "type": "minecraft:min",
+                                "argument1": {
+                                  "type": "minecraft:mul",
+                                  "argument1": 0.5,
+                                  "argument2": {
+                                    "type": "minecraft:add",
+                                    "argument1": {
+                                      "type": "minecraft:abs",
+                                      "argument": {
+                                        "type": "minecraft:add",
+                                        "argument1": "minecraft:overworld/continents",
+                                        "argument2": -0.14
+                                      }
+                                    },
+                                    "argument2": {
+                                      "type": "minecraft:add",
+                                      "argument1": "minecraft:overworld/continents",
+                                      "argument2": -0.14
+                                    }
+                                  }
+                                },
+                                "argument2": 0.011
+                              }
+                            },
+                            "argument2": {
+                              "type": "minecraft:add",
+                              "argument1": {
+                                "type": "minecraft:mul",
+                                "argument1": {
+                                  "type": "minecraft:add",
+                                  "argument1": "aoemod:erosion/erosion_grove",
+                                  "argument2": {
+                                    "type": "minecraft:mul",
+                                    "argument1": -1,
+                                    "argument2": "aoemod:erosion/erosion_snowy_taiga"
+                                  }
+                                },
+                                "argument2": {
+                                  "type": "minecraft:min",
+                                  "argument1": {
+                                    "type": "minecraft:mul",
+                                    "argument1": 0.5,
+                                    "argument2": {
+                                      "type": "minecraft:add",
+                                      "argument1": {
+                                        "type": "minecraft:abs",
+                                        "argument": {
+                                          "type": "minecraft:add",
+                                          "argument1": "minecraft:overworld/continents",
+                                          "argument2": -0.15100000000000002
+                                        }
+                                      },
+                                      "argument2": {
+                                        "type": "minecraft:add",
+                                        "argument1": "minecraft:overworld/continents",
+                                        "argument2": -0.15100000000000002
+                                      }
+                                    }
+                                  },
+                                  "argument2": 0.088
+                                }
+                              },
+                              "argument2": {
+                                "type": "minecraft:add",
+                                "argument1": {
+                                  "type": "minecraft:mul",
+                                  "argument1": {
+                                    "type": "minecraft:mul",
+                                    "argument1": {
+                                      "type": "minecraft:add",
+                                      "argument1": "aoemod:erosion/erosion_eroded_badlands",
+                                      "argument2": {
+                                        "type": "minecraft:mul",
+                                        "argument1": -1,
+                                        "argument2": "aoemod:erosion/erosion_grove"
+                                      }
+                                    },
+                                    "argument2": 500.0
+                                  },
+                                  "argument2": {
+                                    "type": "minecraft:min",
+                                    "argument1": {
+                                      "type": "minecraft:mul",
+                                      "argument1": 0.5,
+                                      "argument2": {
+                                        "type": "minecraft:add",
+                                        "argument1": {
+                                          "type": "minecraft:abs",
+                                          "argument": {
+                                            "type": "minecraft:add",
+                                            "argument1": "minecraft:overworld/continents",
+                                            "argument2": -0.25
+                                          }
+                                        },
+                                        "argument2": {
+                                          "type": "minecraft:add",
+                                          "argument1": "minecraft:overworld/continents",
+                                          "argument2": -0.25
+                                        }
+                                      }
+                                    },
+                                    "argument2": 0.002
+                                  }
+                                },
+                                "argument2": {
+                                  "type": "minecraft:add",
+                                  "argument1": {
+                                    "type": "minecraft:mul",
+                                    "argument1": {
+                                      "type": "minecraft:add",
+                                      "argument1": "aoemod:erosion/erosion_eroded_badlands",
+                                      "argument2": {
+                                        "type": "minecraft:mul",
+                                        "argument1": -1,
+                                        "argument2": "aoemod:erosion/erosion_grove"
+                                      }
+                                    },
+                                    "argument2": {
+                                      "type": "minecraft:min",
+                                      "argument1": {
+                                        "type": "minecraft:mul",
+                                        "argument1": 0.5,
+                                        "argument2": {
+                                          "type": "minecraft:add",
+                                          "argument1": {
+                                            "type": "minecraft:abs",
+                                            "argument": {
+                                              "type": "minecraft:add",
+                                              "argument1": "minecraft:overworld/continents",
+                                              "argument2": -0.252
+                                            }
+                                          },
+                                          "argument2": {
+                                            "type": "minecraft:add",
+                                            "argument1": "minecraft:overworld/continents",
+                                            "argument2": -0.252
+                                          }
+                                        }
+                                      },
+                                      "argument2": 0.016
+                                    }
+                                  },
+                                  "argument2": 0
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

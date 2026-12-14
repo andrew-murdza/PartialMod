@@ -1,27 +1,53 @@
 {
-  "type": "aoemod:aoedim_type",
+  "type": "minecraft:overworld",
   "generator": {
     "type": "minecraft:noise",
     "settings": "aoemod:aoedim",
     "biome_source": {
       "type": "minecraft:multi_noise",
-      "biomes":
-      [
+      "biomes": [
         {
-          "biome": "aoemod:rainforestnew",
+          "biome": "aoemod:warm_ocean",
           "parameters": {
             "temperature": 0,
             "humidity": 0,
             "continentalness": [
               -1,
-              -0.38
+              -0.28
             ],
             "erosion": 0,
             "weirdness": 0,
-            "depth": [
-              0,
-              1
+            "depth": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "aoemod:beach",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": [
+              -0.28,
+              -0.26
             ],
+            "erosion": 0,
+            "weirdness": 0,
+            "depth": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "aoemod:jungle",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": [
+              -0.26,
+              -0.15
+            ],
+            "erosion": 0,
+            "weirdness": 0,
+            "depth": 0,
             "offset": 0
           }
         },
@@ -31,15 +57,12 @@
             "temperature": 0,
             "humidity": 0,
             "continentalness": [
-              -0.38,
-              -0.1
+              -0.15,
+              -0.01
             ],
             "erosion": 0,
             "weirdness": 0,
-            "depth": [
-              0,
-              1
-            ],
+            "depth": 0,
             "offset": 0
           }
         },
@@ -49,15 +72,12 @@
             "temperature": 0,
             "humidity": 0,
             "continentalness": [
-              -0.1,
-              0.1
+              -0.01,
+              0.12
             ],
             "erosion": 0,
             "weirdness": 0,
-            "depth": [
-              0,
-              1
-            ],
+            "depth": 0,
             "offset": 0
           }
         },
@@ -67,106 +87,60 @@
             "temperature": 0,
             "humidity": 0,
             "continentalness": [
-              0.1,
-              0.38
+              0.12,
+              0.14
             ],
             "erosion": 0,
             "weirdness": 0,
-            "depth": [
-              0,
-              1
-            ],
+            "depth": 0,
             "offset": 0
           }
         },
         {
-          "biome": "aoemod:desert",
+          "biome": "aoemod:grove",
           "parameters": {
             "temperature": 0,
             "humidity": 0,
             "continentalness": [
-              0.38,
-              1
+              0.14,
+              0.25
             ],
             "erosion": 0,
             "weirdness": 0,
-            "depth": [
-              0.32,
-              1
-            ],
+            "depth": 0,
             "offset": 0
           }
         },
         {
-          "biome": "aoemod:crimson_forest",
+          "biome": "aoemod:eroded_badlands",
           "parameters": {
             "temperature": 0,
             "humidity": 0,
             "continentalness": [
-              0.38,
-              1
+              0.25,
+              0.27
             ],
             "erosion": 0,
             "weirdness": 0,
-            "depth": [
-              0.24,
-              0.32
-            ],
+            "depth": 0,
             "offset": 0
           }
         },
         {
-          "biome": "aoemod:warped_forest",
+          "biome": "aoemod:badlands",
           "parameters": {
             "temperature": 0,
             "humidity": 0,
             "continentalness": [
-              0.38,
+              0.27,
               1
             ],
             "erosion": 0,
             "weirdness": 0,
-            "depth": [
-              0.16,
-              0.24
-            ],
+            "depth": 0,
             "offset": 0
           }
-        },        {
-        "biome": "aoemod:soul_sand_valley",
-        "parameters": {
-          "temperature": 0,
-          "humidity": 0,
-          "continentalness": [
-            0.38,
-            1
-          ],
-          "erosion": 0,
-          "weirdness": 0,
-          "depth": [
-            0.08,
-            0.16
-          ],
-          "offset": 0
         }
-      },        {
-        "biome": "aoemod:basalt_delta",
-        "parameters": {
-          "temperature": 0,
-          "humidity": 0,
-          "continentalness": [
-            0.38,
-            1
-          ],
-          "erosion": 0,
-          "weirdness": 0,
-          "depth": [
-            0,
-            0.08
-          ],
-          "offset": 0
-        }
-      }
       ]
     }
   }

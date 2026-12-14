@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": "aoemod:ridges/ridges_snowy_taiga_max",
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": -1,
+        "argument2": "aoemod:ridges/ridges_snowy_taiga_min"
+      }
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": 0.5,
+      "argument2": "aoemod:ridges_helper"
+    }
+  },
+  "argument2": "aoemod:ridges/ridges_snowy_taiga_min"
+}
